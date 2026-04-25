@@ -1,0 +1,12 @@
+# Ignore dataset files
+*.csv
+
+# Ignore temporary and fix scripts
+*.py
+
+# Ignore instruction and sample PDFs
+ProjectINSE6220-Winter26.pdf
+SampleReport*.pdf
+
+# Ignore the embedded repository folder
+INSE6220/
